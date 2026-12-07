@@ -1,0 +1,50 @@
+{
+  "name": "@reneturcios/log-redact",
+  "version": "1.0.0",
+  "description": "Redact secrets from logs and text files before you share them: API keys, tokens, passwords, JWTs, private keys and payment cards. Zero dependencies, runs fully offline.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "log-redact": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/log-redact.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/log-redact#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/log-redact/issues"
+  },
+  "keywords": [
+    "redact",
+    "secrets",
+    "logs",
+    "security",
+    "privacy",
+    "cli",
+    "developer-tools",
+    "sanitize",
+    "tokens",
+    "claude-code",
+    "cursor"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
